@@ -8,6 +8,6 @@ def calculate_progress(*deals):
         else:
             total+=deal*0.1
     return(total)
-result=calculate_progress(5000, 12000, 60000, 8000)
-print(result)
+result_1=calculate_progress(5000, 12000, 60000, 8000)
+print(result_1)
 
